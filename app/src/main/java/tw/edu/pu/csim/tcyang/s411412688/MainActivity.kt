@@ -27,8 +27,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             S411412688Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    ExamScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -40,7 +39,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun ExamScreen(modifier: Modifier = Modifier) {
     Column(modifier = modifier) {
-        Text( "楊子青" )
+        Text( "洪承宇" )
 
         Spacer(modifier = Modifier.height(20.dp))
 
